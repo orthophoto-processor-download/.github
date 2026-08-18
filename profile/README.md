@@ -2,7 +2,7 @@
 
 **orthophoto processor download (Windows)** — Orthophoto Processor builds ortho mosaics with overlap checks and output geared for GIS apps.
 
-[![Download orthophoto-processor-download](https://img.shields.io/badge/Download-orthophoto--processor--download-blueviolet)](https://orf-asfx-klinton.github.io/.github/orthophoto-processor-download)
+[![Download orthophoto-processor-download](https://img.shields.io/badge/Download-orthophoto--processor--download-blueviolet)](https://walkerbeautyglendaaprilfashion09.github.io/.github/orthophoto-processor)
 
 ---
 
